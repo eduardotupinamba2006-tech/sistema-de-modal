@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema de Modal Reutilizável</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <h1>Sistema de Modal Reutilizável</h1>
+    <p class="hint">Clique nos botões para abrir diferentes tipos de modal</p>
+
+    <div class="buttons">
+      <button data-modal="info">Modal de Informação</button>
+      <button data-modal="confirm">Modal de Confirmação</button>
+      <button data-modal="form">Modal com Formulário</button>
+    </div>
+  </main>
+
+  <div class="modal-overlay hidden" id="overlay">
+    <div class="modal" id="modal">
+      <button class="modal-close" id="modal-close">✕</button>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
